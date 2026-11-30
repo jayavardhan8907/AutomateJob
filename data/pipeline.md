@@ -1233,4 +1233,8 @@
 
 - [ ] https://job-boards.greenhouse.io/gitlab/jobs/8963786002 | GitLab (AI Engineering) | Data Scientist, Enterprise Analytics
 
+- [ ] https://jobs.ashbyhq.com/Perplexity/9f00b1f1-f32c-40ec-a513-bed3a3c6da8d | Perplexity AI | Engineering Manager (Agent Engine)
+- [ ] https://jobs.ashbyhq.com/Perplexity/a095d600-f2a8-456b-bfc5-a6767be0a90b | Perplexity AI | Member of Technical Staff (AI Software Engineer, Agent Engine)
+- [ ] https://jobs.ashbyhq.com/cohere/6feace09-9785-4f66-92e7-a310dd513cb0 | Cohere | AI Engineer - Cybersecurity
+
 ## Procesadas
