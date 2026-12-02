@@ -1237,4 +1237,8 @@
 - [ ] https://jobs.ashbyhq.com/Perplexity/a095d600-f2a8-456b-bfc5-a6767be0a90b | Perplexity AI | Member of Technical Staff (AI Software Engineer, Agent Engine)
 - [ ] https://jobs.ashbyhq.com/cohere/6feace09-9785-4f66-92e7-a310dd513cb0 | Cohere | AI Engineer - Cybersecurity
 
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5497327008 | Anthropic | Product Manager, GTM Agents
+- [ ] https://jobs.ashbyhq.com/Deepgram/4a6b5eb2-4720-4ec8-8d7d-4ae0f7bbe2cc | Deepgram | SDET, Agentic AI (Desktop Apps)
+- [ ] https://job-boards.greenhouse.io/scaleai/jobs/4758377005 | Scale AI | Senior Quality Software Engineer, Agentic Applications 
+
 ## Procesadas
