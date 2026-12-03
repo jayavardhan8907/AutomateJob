@@ -1241,4 +1241,7 @@
 - [ ] https://jobs.ashbyhq.com/Deepgram/4a6b5eb2-4720-4ec8-8d7d-4ae0f7bbe2cc | Deepgram | SDET, Agentic AI (Desktop Apps)
 - [ ] https://job-boards.greenhouse.io/scaleai/jobs/4758377005 | Scale AI | Senior Quality Software Engineer, Agentic Applications 
 
+- [ ] https://jobs.ashbyhq.com/langchain/8b83f97a-12fb-42a6-9697-c3ef07646335 | LangChain | Sales Development Representative (SF based, APAC Region coverage) 
+- [ ] https://jobs.ashbyhq.com/twelve-labs/65acf67a-a9b5-4d69-9988-032bae6de486 | Twelve Labs | ML Research Engineer, Multimodal Embeddings & Decision Models
+
 ## Procesadas
