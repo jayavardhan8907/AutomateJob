@@ -1248,4 +1248,7 @@
 - [ ] https://jobs.ashbyhq.com/Sierra/d8600e89-7541-4592-9503-b78d5f094f3b | Sierra AI | Strategist Lead, Agent Development
 - [ ] https://job-boards.greenhouse.io/gitlab/jobs/8935315002 | GitLab (AI Engineering) | Backend Engineer, Trusted Agentic Development
 
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5502013008 | Anthropic | Applied AI Architect, Industries
+- [ ] https://jobs.ashbyhq.com/baseten/114188ad-ce2b-4cbf-afd1-c1ce118dd6b9 | Baseten | Engineering Manager, Forward Deployed Engineering (LLM)
+
 ## Procesadas
