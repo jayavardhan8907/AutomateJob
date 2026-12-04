@@ -1244,4 +1244,8 @@
 - [ ] https://jobs.ashbyhq.com/langchain/8b83f97a-12fb-42a6-9697-c3ef07646335 | LangChain | Sales Development Representative (SF based, APAC Region coverage) 
 - [ ] https://jobs.ashbyhq.com/twelve-labs/65acf67a-a9b5-4d69-9988-032bae6de486 | Twelve Labs | ML Research Engineer, Multimodal Embeddings & Decision Models
 
+- [ ] https://jobs.ashbyhq.com/Sierra/1debb753-b863-4e78-b438-ccd0629936e9 | Sierra AI | Strategist Lead, Agent Development (Singapore)
+- [ ] https://jobs.ashbyhq.com/Sierra/d8600e89-7541-4592-9503-b78d5f094f3b | Sierra AI | Strategist Lead, Agent Development
+- [ ] https://job-boards.greenhouse.io/gitlab/jobs/8935315002 | GitLab (AI Engineering) | Backend Engineer, Trusted Agentic Development
+
 ## Procesadas
