@@ -1251,4 +1251,6 @@
 - [ ] https://job-boards.greenhouse.io/anthropic/jobs/5502013008 | Anthropic | Applied AI Architect, Industries
 - [ ] https://jobs.ashbyhq.com/baseten/114188ad-ce2b-4cbf-afd1-c1ce118dd6b9 | Baseten | Engineering Manager, Forward Deployed Engineering (LLM)
 
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5502942008 | Anthropic | Applied AI Architect, Beneficial Deployments (Global Education)
+
 ## Procesadas
