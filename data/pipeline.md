@@ -1253,4 +1253,6 @@
 
 - [ ] https://job-boards.greenhouse.io/anthropic/jobs/5502942008 | Anthropic | Applied AI Architect, Beneficial Deployments (Global Education)
 
+- [ ] https://jobs.ashbyhq.com/baseten/56439678-00db-4d18-8ae8-80391adf0546 | Baseten | Applied AI Engineer
+
 ## Procesadas
