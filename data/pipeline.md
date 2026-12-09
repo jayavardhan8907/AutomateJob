@@ -1255,4 +1255,8 @@
 
 - [ ] https://jobs.ashbyhq.com/baseten/56439678-00db-4d18-8ae8-80391adf0546 | Baseten | Applied AI Engineer
 
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5505465008 | Anthropic | Staff+ Software Engineer, Multi-Agent Systems
+- [ ] https://jobs.ashbyhq.com/Perplexity/9c47f4ce-0928-419f-b1c2-169a8e399a81 | Perplexity AI | Applied AI Architect, Perplexity Computer (London) 
+- [ ] https://databricks.com/company/careers/open-positions/job?gh_jid=8931449002 | Databricks | AI Engineer – Forward Deployed Engineering (AI FDE), U.S. Public Sector (Federal Focus)
+
 ## Procesadas
