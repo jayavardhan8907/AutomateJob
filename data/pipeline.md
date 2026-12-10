@@ -1259,4 +1259,9 @@
 - [ ] https://jobs.ashbyhq.com/Perplexity/9c47f4ce-0928-419f-b1c2-169a8e399a81 | Perplexity AI | Applied AI Architect, Perplexity Computer (London) 
 - [ ] https://databricks.com/company/careers/open-positions/job?gh_jid=8931449002 | Databricks | AI Engineer – Forward Deployed Engineering (AI FDE), U.S. Public Sector (Federal Focus)
 
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5506988008 | Anthropic | Applied AI Engineering Manager, Beneficial Deployments,  Life Sciences (AI in Molecular Design)
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5505956008 | Anthropic | Engineering Manager, Multi-Agent Systems
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5507449008 | Anthropic | [Seoul] Applied AI Architect, Cyber
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5507447008 | Anthropic | [Tokyo] Applied AI Architect, Cyber
+
 ## Procesadas
