@@ -1268,4 +1268,13 @@
 - [ ] https://job-boards.greenhouse.io/anthropic/jobs/5507172008 | Anthropic | Security Architect, Applied AI 
 - [ ] https://job-boards.greenhouse.io/gitlab/jobs/8978340002 | GitLab (AI Engineering) | Staff Backend Engineer, Trusted Agentic Development
 
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5507949008 | Anthropic | Applied AI Architect,Cybersecurity
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5507935008 | Anthropic | Applied AI Architect, Cybersecurity
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5390774008 | Anthropic | Manager, Applied AI Engineer Specialists
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5507180008 | Anthropic | Security Architect, Applied AI
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5508560008 | Anthropic | Staff+ Software Engineer, Multi-Agent Systems
+- [ ] https://jobs.ashbyhq.com/vapi/1bbff9a1-31a0-49cf-b65a-12dd6158f7c1 | Vapi | Machine Learning Engineer 
+- [ ] https://databricks.com/company/careers/open-positions/job?gh_jid=8878948002 | Databricks | Evergreen - AI Engineer, AI FDE
+- [ ] https://jobs.ashbyhq.com/modal/2f5d046a-bd5f-44bb-a606-98bf13577c69 | Modal Labs | Applied AI Architect
+
 ## Procesadas
