@@ -1264,4 +1264,8 @@
 - [ ] https://job-boards.greenhouse.io/anthropic/jobs/5507449008 | Anthropic | [Seoul] Applied AI Architect, Cyber
 - [ ] https://job-boards.greenhouse.io/anthropic/jobs/5507447008 | Anthropic | [Tokyo] Applied AI Architect, Cyber
 
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5507184008 | Anthropic | Security Architect, Applied AI
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5507172008 | Anthropic | Security Architect, Applied AI 
+- [ ] https://job-boards.greenhouse.io/gitlab/jobs/8978340002 | GitLab (AI Engineering) | Staff Backend Engineer, Trusted Agentic Development
+
 ## Procesadas
