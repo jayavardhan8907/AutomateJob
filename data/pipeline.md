@@ -1277,4 +1277,9 @@
 - [ ] https://databricks.com/company/careers/open-positions/job?gh_jid=8878948002 | Databricks | Evergreen - AI Engineer, AI FDE
 - [ ] https://jobs.ashbyhq.com/modal/2f5d046a-bd5f-44bb-a606-98bf13577c69 | Modal Labs | Applied AI Architect
 
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5507943008 | Anthropic | Applied AI Architect,Cybersecurity
+- [ ] https://jobs.ashbyhq.com/Sierra/825215ce-9315-431f-95d0-bd6a831bd2be | Sierra AI | Strategist, Agent Development
+- [ ] https://databricks.com/company/careers/open-positions/job?gh_jid=8878949002 | Databricks | Evergreen - AI Engineer, AI FDE
+- [ ] https://jobs.ashbyhq.com/modal/b94c4578-2d6d-4e86-b0f1-3f8c95ddebe0 | Modal Labs | Applied AI Architect
+
 ## Procesadas
