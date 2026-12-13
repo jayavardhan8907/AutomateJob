@@ -1282,4 +1282,6 @@
 - [ ] https://databricks.com/company/careers/open-positions/job?gh_jid=8878949002 | Databricks | Evergreen - AI Engineer, AI FDE
 - [ ] https://jobs.ashbyhq.com/modal/b94c4578-2d6d-4e86-b0f1-3f8c95ddebe0 | Modal Labs | Applied AI Architect
 
+- [ ] https://jobs.ashbyhq.com/modal/f8e08f46-4617-4eff-b97f-c825a3914aaa | Modal Labs | Applied AI Architect
+
 ## Procesadas
