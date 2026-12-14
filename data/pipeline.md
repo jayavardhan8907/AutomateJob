@@ -1284,4 +1284,6 @@
 
 - [ ] https://jobs.ashbyhq.com/modal/f8e08f46-4617-4eff-b97f-c825a3914aaa | Modal Labs | Applied AI Architect
 
+- [ ] https://jobs.ashbyhq.com/modal/33d8409e-0dbf-47bd-8c38-eb704932a02c | Modal Labs | Applied AI Architect
+
 ## Procesadas
