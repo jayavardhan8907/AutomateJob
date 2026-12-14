@@ -1286,4 +1286,7 @@
 
 - [ ] https://jobs.ashbyhq.com/modal/33d8409e-0dbf-47bd-8c38-eb704932a02c | Modal Labs | Applied AI Architect
 
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5509643008 | Anthropic | Applied AI Architect (Tokyo)
+- [ ] https://databricks.com/company/careers/open-positions/job?gh_jid=8410762002 | Databricks | AI Engineer – Forward Deployed Engineering (AI FDE)
+
 ## Procesadas
