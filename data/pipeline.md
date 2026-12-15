@@ -1289,4 +1289,6 @@
 - [ ] https://job-boards.greenhouse.io/anthropic/jobs/5509643008 | Anthropic | Applied AI Architect (Tokyo)
 - [ ] https://databricks.com/company/careers/open-positions/job?gh_jid=8410762002 | Databricks | AI Engineer – Forward Deployed Engineering (AI FDE)
 
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5509053008 | Anthropic | Manager, Applied AI, Beneficial Deployments (Global Education & Economic Mobility)
+
 ## Procesadas
