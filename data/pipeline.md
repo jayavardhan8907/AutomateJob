@@ -1291,4 +1291,6 @@
 
 - [ ] https://job-boards.greenhouse.io/anthropic/jobs/5509053008 | Anthropic | Manager, Applied AI, Beneficial Deployments (Global Education & Economic Mobility)
 
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5513387008 | Anthropic | Manager, Applied AI Architects Startups EMEA (New Business)
+
 ## Procesadas
