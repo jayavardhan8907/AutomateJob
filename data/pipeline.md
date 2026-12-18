@@ -1295,4 +1295,7 @@
 
 - [ ] https://jobs.ashbyhq.com/cohere/dce2cef0-07cf-494a-b2ae-4270f6de6512 | Cohere | Engineering Manager, FDE Agentic Platform
 
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5515203008 | Anthropic | Applied AI Architect, Cyber Partnerships
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5446014008 | Anthropic | Associate Applied AI, Rotational Program
+
 ## Procesadas
