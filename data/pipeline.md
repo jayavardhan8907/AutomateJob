@@ -1298,4 +1298,6 @@
 - [ ] https://job-boards.greenhouse.io/anthropic/jobs/5515203008 | Anthropic | Applied AI Architect, Cyber Partnerships
 - [ ] https://job-boards.greenhouse.io/anthropic/jobs/5446014008 | Anthropic | Associate Applied AI, Rotational Program
 
+- [ ] https://jobs.ashbyhq.com/cohere/0419fd73-4f3d-4e5e-bb19-95f43b5f65c6 | Cohere | Engineering Manager, Agentic Platform
+
 ## Procesadas
